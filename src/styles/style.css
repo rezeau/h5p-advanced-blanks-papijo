@@ -9,6 +9,8 @@
   vertical-align: middle;
 }
 .h5p-advanced-blanks .h5p-text-input {
+  display: inline-block;
+  width: auto;
   font-family: 'Roboto Mono', 'Lucida Console', Courier, monospace;
   font-size: var(--h5p-theme-font-size-m);
   border-radius: var(--h5p-theme-border-radius-medium);
