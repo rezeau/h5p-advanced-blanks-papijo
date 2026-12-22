@@ -94,7 +94,17 @@
   color: var(--h5p-theme-feedback-incorrect-main);
 }
 
+.h5p-advanced-blanks .blank.h5p-blank-dropdown.correct::after,
+.h5p-advanced-blanks .blank.h5p-blank-dropdown.error::after {
+  right: 0;
+}
+
 /* Actual text paragraphs */
+
+.h5p-advanced-blanks .h5p-advanced-blanks-select-mode,
+.h5p-advanced-blanks .h5p-advanced-blanks-select-mode p {
+  color: var(--h5p-theme-text-secondary);
+}
 
 .h5p-advanced-blanks .h5p-advanced-blanks-type-mode p {
   color: var(--h5p-theme-text-secondary);

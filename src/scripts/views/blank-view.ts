@@ -108,6 +108,7 @@ export default class BlankView {
   }
 
   private createSelectElement(blank: Blank): void {
+    this.dom.classList.add('h5p-blank-dropdown');
     this.dom.append(this.buildNotificationButton(blank));
     const inputWrapper = document.createElement('span');
     inputWrapper.classList.add('h5p-input-wrapper');
